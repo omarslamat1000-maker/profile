@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="الموقع الشخصي للدكتور المهندس عمر عبد الرحيم — استشاري تخطيط استراتيجي وخبير إدارة مشاريع (P3O®). Personal portfolio of Dr. Omer Abd Alraheem — Strategic Planning Consultant & Project Management Expert." />
+  <meta name="author" content="Dr. Omer Abd Alraheem" />
+  <meta name="theme-color" content="#0f5132" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dr. Omer Abd Alraheem — Strategic Planning Consultant" />
+  <meta property="og:description" content="Portfolio, Programme & Project Office (P3O®), strategic planning, governance and urban development." />
+  <meta property="og:type" content="website" />
+
+  <title>د. عمر عبد الرحيم — استشاري تخطيط استراتيجي</title>
+
+  <!-- SVG favicon (crescent — Madinah green) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f5132'/%3E%3Ctext x='16' y='23' font-size='18' text-anchor='middle' fill='%23e0be5a' font-family='Arial'%3E%D8%B9%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts (graceful fallback offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ===== Header ===== -->
+  <header id="header">
+    <nav class="nav">
+      <a href="#hero" class="brand-logo" aria-label="Home">
+        <span class="brand-mark">ع</span>
+        <span class="brand-name" id="brandName"></span>
+      </a>
+      <div class="nav-links" id="navLinks"></div>
+      <div class="nav-actions">
+        <button class="icon-btn lang-btn" id="langToggle" title="Language / اللغة" aria-label="Toggle language">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" title="Theme" aria-label="Toggle theme">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== Sections (rendered by JS) ===== -->
+  <main>
+    <section class="hero" id="hero"></section>
+    <section id="about"></section>
+    <section class="stats" id="stats"></section>
+    <section id="skills"></section>
+    <section id="experience"></section>
+    <section id="education"></section>
+    <section id="certs"></section>
+    <section id="publications"></section>
+    <section class="contact" id="contact"></section>
+  </main>
+
+  <footer id="footer"></footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
